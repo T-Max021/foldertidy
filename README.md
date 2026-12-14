@@ -1,7 +1,7 @@
 # foldertidy
 
 ![tests](https://github.com/T-Max021/foldertidy/actions/workflows/tests.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 **Sort a messy folder (like Downloads) into neat subfolders in one command, and undo it just as fast.**
